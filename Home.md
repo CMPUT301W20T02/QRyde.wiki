@@ -15,4 +15,4 @@ MayowaL
 * [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/wiki/User-Interface-Mockup)
 * Storyboard Sequences
 * Object-Oriented Analysis
-* Glossary and Information Sources
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T02/QRyde/wiki/Glossary-and-Information-Sources)
