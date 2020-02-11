@@ -9,3 +9,5 @@ shanerrr
 MayowaL
 
 ### Project Part 2 Deliverables
+* Product Backlog
+* Sprint Planning and Reviews
