@@ -1,4 +1,4 @@
-### Qryde
+# Qryde
 
 ## Driver 
 Drivers can search for open ride requests from riders, they can browse from nearby ride requests and accept ride requests that they are willing to furfill
