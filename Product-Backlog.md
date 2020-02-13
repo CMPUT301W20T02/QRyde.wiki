@@ -53,19 +53,19 @@ Risk:
 
 **US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
 
-Rationale: 
+Rationale: Rider should be able to confirm to the app when a driver has succesfully accepted their ride request and then open the payment feature of the app to pay the driver upon arrival
 
-WS:
+WS: 1
 
-Risk:
+Risk: low
 
 **US 01.08.01: As a rider, I want to cancel a ride before the rider picks me up.**
 
-Rationale: 
+Rationale: Rider should be able to cancel a ride request after a driver has successfully accepted the ride request but before they are picked up by the driver
 
-WS:
+WS: 2
 
-Risk:
+Risk: medium
 
 **US 1.10.01: As a rider, I want to see the driver's profile and ratings.**
 
@@ -77,11 +77,11 @@ Risk:
 
 **US 1.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.**
 
-Rationale: 
+Rationale: Rider should be able to click on a driver's name or profile picture which brings up driver information (rating, name, address, car type, etc.)
 
-WS:
+WS: medium
 
-Risk:
+Risk: 2
 
 
 ### **Status**
