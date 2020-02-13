@@ -6,6 +6,12 @@ For all user story requirements, these are the related rationale, estimated work
 
 **US 01.01.01: As a rider, I want to request rides between two locations.**
 
+Rationale: 
+
+WS:
+
+Risk: 
+
 **US 01.02.01: As a rider, I want to see current request I have open.**
 
 Rationale: 
@@ -48,11 +54,35 @@ Risk:
 
 **US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
 
+Rationale: 
+
+WS:
+
+Risk:
+
 **US 01.08.01: As a rider, I want to cancel a ride before the rider picks me up.**
+
+Rationale: 
+
+WS:
+
+Risk:
 
 **US 1.10.01: As a rider, I want to see the driver's profile and ratings.**
 
+Rationale: 
+
+WS:
+
+Risk:
+
 **US 1.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.**
+
+Rationale: 
+
+WS:
+
+Risk:
 
 
 ### **Status**
@@ -60,15 +90,39 @@ Risk:
 
 **US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in**
 
+Rationale: 
+
+WS:
+
+Risk:
+
 
 ### **User profile**
 
 
 US 03.01.01: As a user, I want a profile with a unique username and my contact information.
 
+Rationale: 
+
+WS:
+
+Risk:
+
 US 03.02.01: As a user, I want to edit the contact information in my profile.
 
+Rationale: 
+
+WS:
+
+Risk:
+
 US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+
+Rationale: 
+
+WS:
+
+Risk:
 
 
 **Searching**
@@ -76,15 +130,39 @@ US 03.03.01: As a user, I want to, when a username is presented for a thing, ret
 
 US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.
 
+Rationale: 
+
+WS:
+
+Risk:
+
 
 **Accepting**
 
 
 US 05.01.01: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 
+Rationale: 
+
+WS:
+
+Risk:
+
 US 05.02.01: As a driver, I want to view the current active request.
 
+Rationale: 
+
+WS:
+
+Risk:
+
 US 05.03.01: As a driver, I want to be notified if my ride offer was accepted.
+
+Rationale: 
+
+WS:
+
+Risk:
 
 
 **Offline behavior**
@@ -112,6 +190,12 @@ Risk: High
 
 **US 07.01.01: As a rider, I want to specify a start and end geo locations on a map for a request.**
 
+Rationale: 
+
+WS:
+
+Risk:
+
 **US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.**
 
 Rationale: Driver should be able to see all available rides with respect to his location on the map view
@@ -125,4 +209,16 @@ Risk:
 
 **US 08.01.01: As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.**
 
+Rationale: 
+
+WS:
+
+Risk:
+
 **US 08.02.01: As a driver I want to scan my rider's QR-Bucks to get paid!**
+
+Rationale: 
+
+WS:
+
+Risk:
