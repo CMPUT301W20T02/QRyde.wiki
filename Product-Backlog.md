@@ -6,31 +6,31 @@ For all user story requirements, these are the related rationale, estimated work
 
 **US 01.01.01: As a rider, I want to request rides between two locations.**
 
-Rationale: 
+Rationale: Riders should be able to request a ride from their location to a destination by entering an address and confirming a payment price.
 
-WS:
+WS: 2
 
-Risk: 
+Risk: low
 
 **US 01.02.01: As a rider, I want to see current request I have open.**
 
-Rationale: 
+Rationale: Riders should be able to view their available request while waiting for a driver to accept it.
 
-WS: 2
+WS: 1
 
-Risk: 
+Risk: low
 
 **US 01.03.01: As a rider, I want to be notified if my request is accepted.**
 
-Rationale: 
+Rationale: Riders should get a notification when a driver has accepted their request. They should also get a preview of the driver's profile along with a final prompt to confirm the ride when this happens.
 
-WS: 2
+WS: 1
 
 Risk: 
 
 **US 01.04.01: As a rider, I want to cancel requests.**
 
-Rationale: 
+Rationale: Riders should be able to cancel their available request while waiting for a driver, when a driver has accepted their request, and while the driver is on the way during a confirmed request.
 
 WS: 2
 
@@ -38,16 +38,15 @@ Risk: 1
 
 **US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request.**
 
-Rationale: 
+Rationale: While viewing a driver's profile, riders should be able to press the driver's phone number/email which will send them to a new activity with the driver's information filled in. To dialpad on pressing the number and create e-mail message on selecting e-mail 
 
-WS: ??
+WS: 3
 
-Risk: ??
+Risk: High 
 
 **US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.**
 
-Rationale: Rider should be given an estimate of the trip cost upon selecting destination, and have the option to pay more than the estimate
-
+Rationale: Rider should be given an estimate of the trip cost upon selecting destination, and have the option to pay more than the estimate.
 WS: 2
 
 Risk: 
