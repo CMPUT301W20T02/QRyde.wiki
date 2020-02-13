@@ -8,7 +8,7 @@ For all user story requirements, these are the related rationale/logistics(L:), 
 
 **US 01.02.01: As a rider, I want to see current request I have open.**
 
-L: Display to rider on button press the _AvailableRide_ from _AvailableRideArray_, status will be 'pending'(waiting for driver to accept)
+L: Display to rider on button press the _AvailableRide_ status will be 'pending'(waiting for driver to accept)
 
 W: 2
 
