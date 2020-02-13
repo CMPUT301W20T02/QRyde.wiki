@@ -128,7 +128,7 @@ Risk: medium
 
 US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.
 
-Rationale: Drivers, within a certain range of a rider, will be alerted when a rider requests a ride. First driver to accept request will be the driver for that rider. 
+Rationale: Drivers, within a certain range of a rider, will be alerted when a rider requests a ride. Drivers that accepts the request will be chosen by the rider. 
 
 WS: 2
 
