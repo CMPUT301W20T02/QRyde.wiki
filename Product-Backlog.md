@@ -186,7 +186,7 @@ Risk: High
 ### **Location**
 
 
-**US 07.01.01: As a rider, I want to specify a start and end geo locations on a map for a request.**
+**US 07.01.01: As a rider, I want to specify a start and end geo-locations on a map for a request.**
 
 Rationale: Similar to US 01.01.01, riders should also be able to select a point on the map view and set it as their start location or destination.
 
@@ -205,18 +205,18 @@ Risk: high
 ### **Payment**
 
 
-**US 08.01.01: As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.**
+**US 08.01.01: As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.**
 
-Rationale: 
+Rationale: After selecting a payment value to offer, the app should generate a QR code attached to the rider's profile which represents this payment value
 
-WS:
+WS: 3
 
-Risk:
+Risk: high
 
-**US 08.02.01: As a driver I want to scan my rider's QR-Bucks to get paid!**
+**US 08.02.01: As a driver, I want to scan my rider's QR-Bucks to get paid!**
 
-Rationale: 
+Rationale: Driver should be able to scan a QR code using their camera that represents a payment value and then this payment value is added to the driver's total and deducted from the driver's total
 
-WS:
+WS: 3
 
-Risk:
+Risk: high
