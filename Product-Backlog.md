@@ -129,11 +129,11 @@ Risk:
 
 US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.
 
-Rationale: 
+Rationale: Drivers, within a certain range of a rider, will be alerted when a rider requests a ride. First driver to accept request will be the driver for that rider. 
 
-WS:
+WS: 2
 
-Risk:
+Risk: High
 
 
 ### **Accepting**
