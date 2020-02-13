@@ -125,7 +125,7 @@ WS:
 Risk:
 
 
-**Searching**
+### **Searching**
 
 
 US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.
@@ -137,7 +137,7 @@ WS:
 Risk:
 
 
-**Accepting**
+### **Accepting**
 
 
 US 05.01.01: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
@@ -165,7 +165,7 @@ WS:
 Risk:
 
 
-**Offline behavior**
+### **Offline behavior**
 
 
 **US 06.01.01: As a driver, I want to see requests that I already accepted while offline.**
