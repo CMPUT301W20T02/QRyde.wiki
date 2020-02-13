@@ -9,7 +9,7 @@ shanerrr
 MayowaL
 
 ### Project Part 2 Deliverables
-* [Product Backlog] (https://github.com/CMPUT301W20T02/QRyde/wiki/Product-Backlog)
+* (https://github.com/CMPUT301W20T02/QRyde/wiki/Product-Backlog)
 * Sprint Planning and Reviews
 * [Work Distribution](https://github.com/CMPUT301W20T02/QRyde/wiki/Work-Distribution)
 * [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/wiki/User-Interface-Mockup)
