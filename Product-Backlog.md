@@ -180,7 +180,7 @@ Risk: High
 
 Rationale: 
 
-WS: 5
+WS: 3
 
 Risk: High
 
@@ -190,19 +190,19 @@ Risk: High
 
 **US 07.01.01: As a rider, I want to specify a start and end geo locations on a map for a request.**
 
-Rationale: 
+Rationale: Riders should be able to request a ride from their location by entering a destination address. Riders should also be able to select a point on the map view and set it as either start location or destination.
 
-WS:
+WS: 3
 
-Risk:
+Risk: high
 
 **US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.**
 
-Rationale: Driver should be able to see all available rides with respect to his location on the map view
+Rationale: Drivers should be able to see all available ride start locations with respect to their position on the map view. When a start location is selected, the next view should show the path to the destination, a preview of the rider's profile, and an estimate of the cost.
 
-WS: 4
+WS: 3
 
-Risk: 
+Risk: high
 
 ### **Payment**
 
