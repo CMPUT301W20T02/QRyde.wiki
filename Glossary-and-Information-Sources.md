@@ -2,7 +2,7 @@
 This is an application that allows users to hail rides from drivers, users will pay drivers in a new form of currency known as QR-Bucks
 
 ## Glossary 
-* **User**: A registered individual that uses the QRyde Application, users sign up for the service with a unique username and a password of their choosing 
+* **User**: A registered individual that uses the QRyde Application, users sign up for the service with a unique username and a password of their choosing , users are either drivers or riders
 
 * **Driver**: Drivers can search for open ride requests from riders, they can browse from nearby ride requests and accept ride requests that they are willing to fulfill
 
@@ -19,6 +19,7 @@ This is an application that allows users to hail rides from drivers, users will 
 * **Ride Status**: Pending corresponds to available requests, confirmed corresponds to a confirmed ride, and canceled corresponds to a ride request that the user has canceled, completed indicates that the ride has concluded and that payment has taken place
 
 * **Ride History**: A list that displays the start point and end point of previous rides that the user has participated in, also includes the name of the driver and the amount of QRBucks paid
+
 
 
 ## License
