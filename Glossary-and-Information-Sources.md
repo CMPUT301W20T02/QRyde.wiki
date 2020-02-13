@@ -12,7 +12,7 @@ This is an application that allows users to hail rides from drivers, users will 
 
 * **Confirmed Ride**: A ride request that is accepted by an active driver
 
-* **QRBank**: A database that stores the QRBucks currency, each user has access to their own QRBank wallet
+* **QRBank**: A database that stores the QRBucks currency, each user has access to their own QRBank wallet which contains their own QRBucks
 
 * **QRBucks**: A new type of currency that integrates QR technology, riders generate the QRBucks from their QRBank and drivers scan the QRCode to get paid
 
