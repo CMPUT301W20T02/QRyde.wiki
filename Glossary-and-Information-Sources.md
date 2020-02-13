@@ -2,11 +2,17 @@
 This is an application that allows users to hail rides from drivers, users will pay drivers in a new form of currency known as QR-Bucks
 
 ## Glossary 
-* Driver: Drivers can search for open ride requests from riders, they can browse from nearby ride requests and accept ride requests that they are willing to furfill
+* **Driver**: Drivers can search for open ride requests from riders, they can browse from nearby ride requests and accept ride requests that they are willing to furfill
 
-* Rider: Riders are able to request for rides from drivers, they will be to describe the beginning and end of their ride experience and also give a suggested payment for the driver
+* **Active Driver**: Drivers that are currently on deployment and looking for rider requests to fill
 
-* QRBucks
+* **Rider**: Riders are able to request for rides from drivers, they will be to describe the beginning and end of their ride experience and also give a suggested payment for the driver
+
+* **Confirmed Ride**: A ride request that has been accepted by an active driver
+
+* **QRBucks**: A new type of currency that integrates QR technology, riders generate the QRBucks and drivers scan the QRCode to get paid
+
+
 
 ## License
 
