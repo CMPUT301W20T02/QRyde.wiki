@@ -30,7 +30,7 @@ Risk:
 
 **US 01.04.01: As a rider, I want to cancel requests.**
 
-Rationale: Riders should be able to cancel their available request while waiting for a driver, when a driver has accepted their request, and while the driver is on the way during a confirmed request.
+Rationale: Riders should be able to cancel their available request while waiting for a driver when a driver has accepted their request, and while the driver is on the way during a confirmed request.
 
 WS: 2
 
@@ -100,27 +100,27 @@ Risk: high
 
 US 03.01.01: As a user, I want a profile with a unique username and my contact information.
 
-Rationale: 
+Rationale: Riders and Drivers should be able to set up a profile which is indexed by a unique username and it contains their contact information (phone number, email)
 
-WS:
+WS: 1
 
-Risk:
+Risk: low
 
 US 03.02.01: As a user, I want to edit the contact information in my profile.
 
-Rationale: 
+Rationale: Riders and Drivers should be able to go into their profile and update their contact information
 
-WS:
+WS: 2
 
-Risk:
+Risk: medium
 
 US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
-Rationale: 
+Rationale: Riders should be able to see the contact information of a driver when they click on the drivers profile. Similarly a driver should be able to see the contact information of a rider when they click on the drivers profile
 
-WS:
+WS: 2
 
-Risk:
+Risk: medium
 
 
 ### **Searching**
@@ -148,11 +148,11 @@ Risk: High
 
 US 05.02.01: As a driver, I want to view the current active request.
 
-Rationale: Once a driver accepts a rider request, the driver will be provided details about the rider including name, username, payment type and destination. When the ride is done, the current request will go into history. 
+Rationale: 
 
-WS: 1
+WS:
 
-Risk: low
+Risk:
 
 US 05.03.01: As a driver, I want to be notified if my ride offer was accepted.
 
