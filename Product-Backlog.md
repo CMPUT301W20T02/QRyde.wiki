@@ -69,15 +69,15 @@ Risk: medium
 
 **US 1.10.01: As a rider, I want to see the driver's profile and ratings.**
 
-Rationale: 
+Rationale: Rider should be able to click on a driver's name or profile picture which brings up driver information (rating, name, address, car type, etc.)
 
-WS:
+WS: medium
 
-Risk:
+Risk: 2
 
 **US 1.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.**
 
-Rationale: Rider should be able to click on a driver's name or profile picture which brings up driver information (rating, name, address, car type, etc.)
+Rationale: Rider should have the option to select a thumbs up/ thumbs down which adds/removes a value to the drivers overall rating
 
 WS: medium
 
