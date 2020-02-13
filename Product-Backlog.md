@@ -89,12 +89,11 @@ Risk: 2
 
 **US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in**
 
-Rationale: 
+Rationale: Riders should be able to see whether or not a ride request that they have entered is pending, confirmed, cancelled or completed. Similarly, a driver should be able to see what ride requests are pending and whether ride requests that they have accepted are confirmed, cancelled or completed
 
-WS:
+WS: 3
 
-Risk:
-
+Risk: high
 
 ### **User profile**
 
