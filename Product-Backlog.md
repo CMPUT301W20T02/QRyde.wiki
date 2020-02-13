@@ -1,4 +1,4 @@
-For all user story requirements, these are the related rationale/logistics(L:), estimated work size(W:1-5) and implementation risk level (R: low, medium, high)
+For all user story requirements, these are the related rationale/logistics(L), estimated work size(W:1-5) and implementation risk level (R: low, medium, high)
 
 
 ### **Requests**
