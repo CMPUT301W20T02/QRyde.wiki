@@ -10,7 +10,7 @@ This is an application that allows users to hail rides from drivers, users will 
 
 * **Active Driver**: Drivers that are currently on deployment and looking for rider requests to fill
 
-* **Confirmed Ride**: A ride request that has been accepted by an active driver
+* **Confirmed Ride**: A ride request that is accepted by an active driver
 
 * **QRBucks**: A new type of currency that integrates QR technology, riders generate the QRBucks and drivers scan the QRCode to get paid
 
