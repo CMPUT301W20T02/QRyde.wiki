@@ -10,7 +10,9 @@ This is an application that allows users to hail rides from drivers, users will 
 
 * **Active Driver**: Drivers that are currently on deployment and looking for rider requests to fill
 
-* **Confirmed Ride**: A ride request that is accepted by an active driver
+* **Available Ride**: Rider has created a request with start location, destination, and offer amount. Waiting for a driver to accept the ride.
+
+* **Confirmed Ride**: A ride request that is accepted by an active driver and confirmed by the rider.
 
 * **QRBank**: A database that stores the QRBucks currency, each user has access to their own QRBank wallet which contains their own QRBucks
 
