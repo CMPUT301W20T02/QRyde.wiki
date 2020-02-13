@@ -26,7 +26,7 @@ Rationale: Riders should get a notification when a driver has accepted their req
 
 WS: 1
 
-Risk: 
+Risk: low
 
 **US 01.04.01: As a rider, I want to cancel requests.**
 
