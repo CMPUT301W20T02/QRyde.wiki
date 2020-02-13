@@ -7,6 +7,7 @@ mustafakhairullah
 kangxi11
 shanerrr
 MayowaL
+n00b4ever
 
 ### Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T02/QRyde/wiki/Product-Backlog)
