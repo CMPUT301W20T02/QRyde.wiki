@@ -190,7 +190,7 @@ Risk: High
 
 **US 07.01.01: As a rider, I want to specify a start and end geo locations on a map for a request.**
 
-Rationale: Riders should be able to request a ride from their location by entering a destination address. Riders should also be able to select a point on the map view and set it as their start location or destination.
+Rationale: Similar to US 01.01.01, riders should also be able to select a point on the map view and set it as their start location or destination.
 
 WS: 3
 
