@@ -148,11 +148,11 @@ Risk: High
 
 US 05.02.01: As a driver, I want to view the current active request.
 
-Rationale: 
+Rationale: Once a driver accepts a rider request, the driver will be provided details about the rider including name, username, payment type and destination. When the ride is done, the current request will go into history. 
 
-WS:
+WS: 1
 
-Risk:
+Risk: low
 
 US 05.03.01: As a driver, I want to be notified if my ride offer was accepted.
 
