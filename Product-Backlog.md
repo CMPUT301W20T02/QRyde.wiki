@@ -8,43 +8,43 @@ For all user story requirements, these are the related rationale/logistics(L:), 
 
 **US 01.02.01: As a rider, I want to see current request I have open.**
 
-L: Display to rider on button press their _AvailableRide_, status will be 'pending'(waiting for driver to accept)
+Rationale: 
 
-W: 2
+WS: 2
 
-R: low
+Risk: 
 
 **US 01.03.01: As a rider, I want to be notified if my request is accepted.**
 
-L: Display to rider the driver's profile information  from _QRydeUser_ and rating from _Driver_, and prompt rider to confirm the driver's offer.
+Rationale: 
 
-W: 2
+WS: 2
 
-R: low
+Risk: 
 
 **US 01.04.01: As a rider, I want to cancel requests.**
 
-L: Set status of _AvailableRide_ to 'cancelled' on button press, delete _AvailableRide_ from _AvailableRideArray_.
+Rationale: 
 
-W: 1
+WS: 2
 
-R: low
+Risk: 1
 
 **US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request.**
 
-L: Pressing driver's email/number from driver profile view will open up phone dialpad/send email popup?
+Rationale: 
 
-W: ??
+WS: ??
 
-R: ??
+Risk: ??
 
 **US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.**
 
-L: Get distance from _RequestRideActivity_ to estimate cost and let rider overwrite the estimated cost with an offer > estimated cost
+Rationale: Rider should be given an estimate of the trip cost upon selecting destination, and have the option to pay more than the estimate
 
-W: ??
+WS: 2
 
-R: ??
+Risk: 
 
 **US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
 
@@ -92,19 +92,19 @@ US 05.03.01: As a driver, I want to be notified if my ride offer was accepted.
 
 **US 06.01.01: As a driver, I want to see requests that I already accepted while offline.**
 
-L:
+Rationale: 
 
-W:
+WS: 5
 
-R: high
+Risk: High
 
 **US 06.02.01: As a rider, I want to see the current request, even if I am offline.**
 
-L:
+Rationale: 
 
-W:
+WS: 5
 
-R: high
+Risk: High
 
 
 ### **Location**
@@ -114,12 +114,11 @@ R: high
 
 **US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.**
 
-L: Display to driver from _AvailableRideArray_ all start locations on map and then show _AvailableRide_ start->destination with path upon selecting. The driver can go back to viewing all available rides if doesn't accept the request.
+Rationale: Driver should be able to see all available rides with respect to his location on the map view
 
-W: 4
+WS: 4
 
-R: medium
-
+Risk: 
 
 ### **Payment**
 
