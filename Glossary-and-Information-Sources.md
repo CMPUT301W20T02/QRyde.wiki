@@ -2,6 +2,8 @@
 This is an application that allows users to hail rides from drivers, users will pay drivers in a new form of currency known as QR-Bucks
 
 ## Glossary 
+* **User**: A registered individual that uses the QRyde Application, users sign up for the service with a unique username and a password of their choosing 
+
 * **Driver**: Drivers can search for open ride requests from riders, they can browse from nearby ride requests and accept ride requests that they are willing to fulfill
 
 * **Rider**: Riders are able to request for rides from drivers, they will be to describe the beginning and end of their ride experience and also give a suggested payment for the driver
