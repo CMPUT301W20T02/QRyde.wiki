@@ -1,6 +1,1 @@
-![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/LoginScreen.jpg)
-![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/Sign%20Up%20Screen.jpg)
-![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/UserMainMap.jpg)
-![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/EnterDestination.jpg)
-![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/UserConfirmTrip.jpg)
-![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/UserRideStatusFindingDriver.jpg)
+
