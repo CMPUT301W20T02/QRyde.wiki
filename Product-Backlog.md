@@ -50,7 +50,7 @@ Rationale: Rider should be given an estimate of the trip cost upon selecting des
 
 WS: 2
 
-Risk: 
+Risk: Medium
 
 **US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
 
