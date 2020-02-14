@@ -8,7 +8,5 @@ Worked on Product Backlog
 ### n00b4ever
 ccid - arden2
 
-Worked on Product Backlog - Location and a portion of Requests
-
-Worked on UML
+Worked on Product Backlog - Location and a portion of Requests<br/>Worked on UML
 
