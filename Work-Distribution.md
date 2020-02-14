@@ -12,7 +12,8 @@ ccid - arden2
 Worked on Product Backlog - Location and a portion of Requests<br/>Worked on UML
 
 **mustafakhairullah**<br/>
-ccid - khairull
+ccid - khairull <br/>
+Worked on Storyboard Sequences
 
 **judalopez**<br/>
 ccid - jlopez
