@@ -141,7 +141,7 @@ Risk: High
 
 US 05.01.01: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 
-Rationale: When a rider requests a ride, first driver to accept the request will be accepting to pick up the rider and the payment method. Once the ride is complete, the payment method used will transfer the money to the driver account. 
+Rationale: When a rider requests a ride, drivers that accept the request will be chosen by the rider. Once the driver is chosen, the driver will have to confirm the request and then will be accepting to pick up the rider and the payment method. Once the ride is complete, the payment method used will transfer the money to the driver account. 
 
 WS: 3
 
