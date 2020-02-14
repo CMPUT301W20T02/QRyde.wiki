@@ -20,7 +20,17 @@ This is an application that allows users to hail rides from drivers, users will 
 
 * **QRBucks**: A new type of currency that integrates QR technology, riders generate the QRBucks from their QRBank and drivers scan the QRCode to get paid
 
-* **Ride Status**: Pending corresponds to available requests, confirmed corresponds to a confirmed ride, cancelled corresponds to a ride request that the user has cancelled, in progress means that the driver has reached the rider and the rider can no longer cancel the ride and completed indicates that the ride has concluded and that payment has taken place.
+* **Ride Status**: 
+
+Pending corresponds to available requests.
+
+Confirmed corresponds to a ride that a user and driver agreed to, and the driver is on the way.
+
+Cancelled corresponds to a ride request that the user has cancelled and must be deleted.
+
+In progress means that the driver has reached the rider and the rider can no longer cancel the ride.
+
+Completed indicates that the ride has concluded and that payment has taken place and will go into finished ride history.
 
 * **Ride History**: A list that displays the start point and end point of previous rides that the user has participated in, also includes the name of the driver and the amount of QRBucks paid
 
