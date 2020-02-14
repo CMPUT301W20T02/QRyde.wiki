@@ -13,7 +13,7 @@ Worked on Product Backlog - Location and a portion of Requests<br/>Worked on UML
 
 **mustafakhairullah**<br/>
 ccid - khairull <br/>
-Worked on Storyboard Sequences
+Worked on Storyboard Sequences and Product Backlog
 
 **judalopez**<br/>
 ccid - jlopez
