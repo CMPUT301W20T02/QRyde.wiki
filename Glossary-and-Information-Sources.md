@@ -4,7 +4,7 @@ This is an application that allows users to hail rides from drivers, users will 
 ## Glossary 
 * **User**: A registered individual that uses the QRyde Application, users sign up for the service with a unique username and a password of their choosing , users are either drivers or riders
 
-* **Profile**: Contains contact information for the user
+* **Profile**: Contains the unique username and contact information for users
 
 * **Driver**: Drivers can search for open ride requests from riders, they can browse from nearby ride requests and accept ride requests that they are willing to fulfill
 
