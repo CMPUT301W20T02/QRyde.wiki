@@ -15,5 +15,5 @@ n00b4ever
 * [Work Distribution](https://github.com/CMPUT301W20T02/QRyde/wiki/Work-Distribution)
 * [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/tree/master/Storyboard/Part_2_Storyboard_Pictures)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/QRyde_Storyboard.pdf)
-* Object-Oriented Analysis
+* [Object-Oriented Analysis]
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T02/QRyde/wiki/Glossary-and-Information-Sources)
