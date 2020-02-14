@@ -26,5 +26,4 @@ ccid - rkang1
 **shanerrr**<br/> 
 ccid - shanuk
 
-Worked on Product Backlog
-Worked a little on UML 
+Worked on Product Backlog<br/>Worked a little on UML 
