@@ -47,6 +47,7 @@ Risk: High
 **US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.**
 
 Rationale: Rider should be given an estimate of the trip cost upon selecting destination, and have the option to pay more than the estimate.
+
 WS: 2
 
 Risk: 
