@@ -1,2 +1,2 @@
 ![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/LoginScreen.jpg)
-![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/Sign%20Up%20Screen.jpg)
+![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/Sign%20Up%20Screen.jpg)
