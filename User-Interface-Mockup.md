@@ -1,1 +1,2 @@
 ![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/DriverProfile.jpg)
+![](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/Part_2_Storyboard_Pictures/EnterDestination.jpg)
