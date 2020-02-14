@@ -24,4 +24,7 @@ ccid - amma
 ccid - rkang1
 
 **shanerrr**<br/> 
-ccid - shanuk 
+ccid - shanuk
+
+Worked on Product Backlog
+Worked a little on UML 
