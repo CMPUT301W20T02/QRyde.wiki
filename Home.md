@@ -14,6 +14,6 @@ n00b4ever
 * Sprint Planning and Reviews
 * [Work Distribution](https://github.com/CMPUT301W20T02/QRyde/wiki/Work-Distribution)
 * [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/wiki/User-Interface-Mockup)
-* Storyboard Sequences
+* [Storyboard Sequences](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/QRyde_Storyboard.pdf)
 * Object-Oriented Analysis
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T02/QRyde/wiki/Glossary-and-Information-Sources)
