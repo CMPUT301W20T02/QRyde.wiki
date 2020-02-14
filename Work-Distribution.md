@@ -1,14 +1,14 @@
 ### Project Part 2 Work Distribution
 
-MayowaL 
+### MayowaL 
 ccid - lajide
 
 Worked on Product Backlog
 
-n00b4ever
+### n00b4ever
 ccid - arden2
 
 Worked on Product Backlog - Location and a portion of Requests
 
-Woked on UML
+Worked on UML
 
