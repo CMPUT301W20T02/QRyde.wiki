@@ -10,3 +10,17 @@ ccid - arden2
 
 Worked on Product Backlog - Location and a portion of Requests<br/>Worked on UML
 
+**mustafakhairullah**<br/>
+ccid - khairull
+
+**judalopez**<br/>
+ccid - jlopez
+
+**atonyma7**</br> 
+ccid - amma
+
+**kangxi11**</br> 
+ccid - rkang1
+
+**shanerrr**</br> 
+ccid - shanuk 
