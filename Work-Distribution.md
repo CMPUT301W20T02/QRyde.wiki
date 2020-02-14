@@ -4,3 +4,8 @@ MayowaL
 ccid - lajide
 Worked on Product Backlog
 
+n00b4ever
+ccid - arden2
+Worked on Product Backlog - Location and portion of Requests
+Woked on UML
+
