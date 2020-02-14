@@ -1,4 +1,4 @@
-For all user story requirements, these are the related rationale, estimated work size(WS:1-3) and implementation risk level(low, medium, high)
+For all user story requirements, these are the related rationale, estimated work size (WS:1-3) and implementation risk level (low, medium, high).
 
 
 ### **Requests**
