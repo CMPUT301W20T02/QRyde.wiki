@@ -168,15 +168,15 @@ Risk: low
 
 **US 06.01.01: As a driver, I want to see requests that I already accepted while offline.**
 
-Rationale: 
+Rationale: Whenever a driver is offline, all requests that was accepted when online will still be available.
 
-WS: 5
+WS: 3
 
 Risk: High
 
 **US 06.02.01: As a rider, I want to see the current request, even if I am offline.**
 
-Rationale: 
+Rationale: Whatever the stage (requesting, in progress, etc.) the rider was in prior to going offline, will still show that stage.
 
 WS: 3
 
