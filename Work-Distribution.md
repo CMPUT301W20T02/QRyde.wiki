@@ -1,4 +1,5 @@
-### Project Part 2 Work Distribution
+### Project Part 2 - Work Distribution
+
 
 **MayowaL**<br/>
 ccid - lajide
