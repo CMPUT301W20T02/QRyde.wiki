@@ -19,9 +19,8 @@ Worked on Storyboard Sequences and Product Backlog
 ccid - jlopez
 
 **atonyma7**<br/> 
-ccid - amma
-Worked on the glossary
-<br/>Worked on UML
+ccid - amma<br/>
+Worked on the glossary and UML diagram
 
 **kangxi11**<br/> 
 ccid - rkang1
