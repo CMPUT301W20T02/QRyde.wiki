@@ -20,6 +20,8 @@ ccid - jlopez
 
 **atonyma7**<br/> 
 ccid - amma
+Worked on the glossary
+<br/>Worked on UML
 
 **kangxi11**<br/> 
 ccid - rkang1
