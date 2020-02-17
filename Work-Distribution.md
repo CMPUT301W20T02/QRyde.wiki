@@ -23,7 +23,8 @@ ccid - amma<br/>
 Worked on the glossary and UML diagram
 
 **kangxi11**<br/> 
-ccid - rkang1
+ccid - rkang1<br/>
+Worked on Wiki, UI Design, and Storyboarding
 
 **shanerrr**<br/> 
 ccid - shanuk
