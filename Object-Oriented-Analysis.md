@@ -1,3 +1,3 @@
 UML Class Diagram Project Part 2
 
-![](UML/301QRydeProjectUMLDiagram.pdf)
+![](https://github.com/CMPUT301W20T02/QRyde/blob/master/UML/301QRydeProjectUMLDiagram-1.png)
