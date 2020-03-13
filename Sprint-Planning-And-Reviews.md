@@ -10,7 +10,7 @@ database - **Ryan**
 
 ### Week 3  March 1-7
 Map and app refinements<br/>
-map - **Shane, Mustafah, Arden**
+map - **Shane, Mustafa, Arden**
 
 ### Week 4  March 8-14
 Map merger with , working app for submissions
