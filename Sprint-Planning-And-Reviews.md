@@ -4,19 +4,51 @@
 _Group work session_
 
 ### Week 2  Feb 23-29
-**Signup, database, login**<br/>
+
+**User stories to start this week:**
+
+US 01.01.01: As a rider, I want to request rides between two locations.
+
+US 01.02.01: As a rider, I want to see current request I have open.
+
+US 01.03.01: As a rider, I want to be notified if my request is accepted.
+
+US 05.01.01: As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
+
+US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.
+
+US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.
+
+
 _Group work session_<br/>
-database - **Ryan**
+
+Map related work: Arden, Mustafa, Shanuk
+Driver and QR related work: Anthony, Juan
+User and Signup related worked: Mayowa, Ryan
 
 ### Week 3  March 1-7
+
+**User stories to start this week::**
+
+US 08.01.01: As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
+
+US 08.02.01: As a driver, I want to scan my rider's QR-Bucks to get paid!
+
+US 07.01.01: As a rider, I want to specify a start and end geo-locations on a map for a request.
+
+US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.
+
+Map related work: Arden, Mustafa, Shanuk
+Driver and QR related work: Anthony, Juan
+User and Signup related worked: Mayowa, Ryan
+
 Map and app refinements<br/>
 map - **Shane, Mustafa, Arden**
 
 ### Week 4  March 8-14
-Map merger with , working app for submissions
+**This week should primarily consist of merging our work together into one application**
 
-
-javadoc - **Mayowa, Juan**
-
-
+Javadocs: **Mayowa, Juan**
+Writing Tests: **Anthony, Mustafa, Arden, Ryan, Shanuk**
+Merging: Everyone should be helping out!
 
