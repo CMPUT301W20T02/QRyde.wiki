@@ -18,3 +18,5 @@ n00b4ever
 * [Work Distribution](https://github.com/CMPUT301W20T02/QRyde/wiki/Work-Distribution)
 * Sprint Planning and Reviews
 
+Project Part 3 Demo</br>
+https://github.com/CMPUT301W20T02/QRyde/blob/master/part3_mp4.mp4
