@@ -21,7 +21,8 @@ US 01.07.01: As a rider, I want to confirm the completion of a request and enabl
 
 US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.
 
-**Work distribution**
+**Work distribution:**
+
 Map related work: Arden, Mustafa, Shanuk
 
 Driver and QR related work: Anthony, Juan
@@ -50,13 +51,13 @@ User and Signup related worked: Mayowa, Ryan
 
 
 ### Week 4  March 8-14
-**This week should primarily consist of merging our work together into one application**
+**This week should primarily consist of merging our work together into one usable application**
 
 **Work distribution:**
 
-Javadocs: **Mayowa, Juan**
+Javadocs: Mayowa, Juan
 
-Writing Tests: **Anthony, Mustafa, Arden, Ryan, Shanuk**
+Writing Tests: Anthony, Mustafa, Arden, Ryan, Shanuk
 
-Merging work together!: Everyone should be helping out!
+Merging work together: Everyone should be helping out!
 
