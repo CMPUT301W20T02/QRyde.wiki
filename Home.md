@@ -16,7 +16,7 @@ n00b4ever
 * [Storyboard Sequences](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/QRyde_Storyboard.pdf)
 * [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/tree/master/Storyboard/Part_2_Storyboard_Pictures)
 * [Work Distribution](https://github.com/CMPUT301W20T02/QRyde/wiki/Work-Distribution)
-* Sprint Planning and Reviews
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W20T02/QRyde/wiki/Sprint-Planning-And-Reviews)
 
 Project Part 3 Demo</br>
 https://github.com/CMPUT301W20T02/QRyde/blob/master/part3_mp4.mp4
