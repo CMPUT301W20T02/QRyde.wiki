@@ -19,11 +19,11 @@ US 04.01.01: As a driver, I want to browse and search for open requests by geo-l
 
 US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.
 
-
-_Group work session_<br/>
-
+**Work distribution**
 Map related work: Arden, Mustafa, Shanuk
+
 Driver and QR related work: Anthony, Juan
+
 User and Signup related worked: Mayowa, Ryan
 
 ### Week 3  March 1-7
@@ -38,6 +38,8 @@ US 07.01.01: As a rider, I want to specify a start and end geo-locations on a ma
 
 US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.
 
+**Work distribution**
+
 Map related work: Arden, Mustafa, Shanuk
 Driver and QR related work: Anthony, Juan
 User and Signup related worked: Mayowa, Ryan
@@ -47,6 +49,8 @@ map - **Shane, Mustafa, Arden**
 
 ### Week 4  March 8-14
 **This week should primarily consist of merging our work together into one application**
+
+**Work distribution**
 
 Javadocs: **Mayowa, Juan**
 Writing Tests: **Anthony, Mustafa, Arden, Ryan, Shanuk**
