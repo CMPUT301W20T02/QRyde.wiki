@@ -42,7 +42,7 @@ US 07.02.01: As a driver, I want to view start and end geo locations on a map fo
 US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.
 
 
-**Work distribution**
+**Work distribution:**
 
 Map related work: Arden, Mustafa, Shanuk
 
