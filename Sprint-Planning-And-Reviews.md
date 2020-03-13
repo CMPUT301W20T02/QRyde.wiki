@@ -28,7 +28,7 @@ User and Signup related worked: Mayowa, Ryan
 
 ### Week 3  March 1-7
 
-**User stories to start this week::**
+**User stories to start this week:**
 
 US 08.01.01: As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
 
@@ -50,11 +50,11 @@ User and Signup related worked: Mayowa, Ryan
 ### Week 4  March 8-14
 **This week should primarily consist of merging our work together into one application**
 
-**Work distribution**
+**Work distribution:**
 
 Javadocs: **Mayowa, Juan**
 
 Writing Tests: **Anthony, Mustafa, Arden, Ryan, Shanuk**
 
-Merging: Everyone should be helping out!
+Merging work together!: Everyone should be helping out!
 
