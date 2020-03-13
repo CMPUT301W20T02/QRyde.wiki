@@ -19,6 +19,8 @@ US 04.01.01: As a driver, I want to browse and search for open requests by geo-l
 
 US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.
 
+US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.
+
 **Work distribution**
 Map related work: Arden, Mustafa, Shanuk
 
