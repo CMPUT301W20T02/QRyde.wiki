@@ -27,7 +27,7 @@ Map related work: Arden, Mustafa, Shanuk
 
 Driver and QR related work: Anthony, Juan
 
-User and Signup related worked: Mayowa, Ryan
+Rider and Signup related worked: Mayowa, Ryan
 
 ### Week 3  March 1-7
 
@@ -47,7 +47,7 @@ Map related work: Arden, Mustafa, Shanuk
 
 Driver and QR related work: Anthony, Juan
 
-User and Signup related worked: Mayowa, Ryan
+Rider and Signup related worked: Mayowa, Ryan
 
 
 ### Week 4  March 8-14
