@@ -12,6 +12,8 @@ WS: 2
 
 Risk: low
 
+Status: Complete
+
 **US 01.02.01: As a rider, I want to see current request I have open.**
 
 Rationale: Riders should be able to view their available request while waiting for a driver to accept it.
@@ -19,6 +21,8 @@ Rationale: Riders should be able to view their available request while waiting f
 WS: 1
 
 Risk: low
+
+Status: Complete
 
 **US 01.03.01: As a rider, I want to be notified if my request is accepted.**
 
@@ -28,6 +32,8 @@ WS: 1
 
 Risk: low
 
+Status: Complete
+
 **US 01.04.01: As a rider, I want to cancel requests.**
 
 Rationale: Riders should be able to cancel their available request while waiting for a driver when a driver has accepted their request, and while the driver is on the way during a confirmed request.
@@ -35,6 +41,8 @@ Rationale: Riders should be able to cancel their available request while waiting
 WS: 2
 
 Risk: 1
+
+Status: Complete
 
 **US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request.**
 
@@ -44,6 +52,8 @@ WS: 3
 
 Risk: High 
 
+Status: Not completed
+
 **US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.**
 
 Rationale: Rider should be given an estimate of the trip cost upon selecting destination, and have the option to pay more than the estimate.
@@ -52,9 +62,13 @@ WS: 2
 
 Risk: Medium
 
+Status: Not completed
+
 **US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
 
 Rationale: Rider should be able to confirm to the app when a driver has succesfully accepted their ride request and then open the payment feature of the app to pay the driver upon arrival
+
+Status: Complete
 
 WS: 1
 
@@ -64,9 +78,14 @@ Risk: low
 
 Rationale: Rider should be able to cancel a ride request after a driver has successfully accepted the ride request but before they are picked up by the driver
 
+Status: Complete
+
 WS: 2
 
 Risk: medium
+
+Status: Not completed
+
 
 **US 1.10.01: As a rider, I want to see the driver's profile and ratings.**
 
@@ -76,6 +95,8 @@ WS: medium
 
 Risk: 2
 
+Status: Not completed
+
 **US 1.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.**
 
 Rationale: Rider should have the option to select a thumbs up/ thumbs down which adds/removes a value to the drivers overall rating
@@ -84,6 +105,7 @@ WS: medium
 
 Risk: 2
 
+Status: Not completed
 
 ### **Status**
 
@@ -96,6 +118,8 @@ WS: 3
 
 Risk: high
 
+Status: Not completed
+
 ### **User profile**
 
 
@@ -107,6 +131,8 @@ WS: 1
 
 Risk: low
 
+Status: Not completed
+
 US 03.02.01: As a user, I want to edit the contact information in my profile.
 
 Rationale: Riders and Drivers should be able to go into their profile and update their contact information
@@ -114,6 +140,8 @@ Rationale: Riders and Drivers should be able to go into their profile and update
 WS: 2
 
 Risk: medium
+
+Status: Not completed
 
 US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
@@ -123,6 +151,7 @@ WS: 2
 
 Risk: medium
 
+Status: Not completed
 
 ### **Searching**
 
@@ -135,6 +164,7 @@ WS: 2
 
 Risk: High
 
+Status: Not completed
 
 ### **Accepting**
 
@@ -146,6 +176,8 @@ Rationale: When a rider requests a ride, drivers that accept the request will be
 WS: 3
 
 Risk: High
+
+Status: Complete
 
 US 05.02.01: As a driver, I want to view the current active request.
 
@@ -163,6 +195,8 @@ WS: 1
 
 Risk: low
 
+Status: Complete
+
 
 ### **Offline behavior**
 
@@ -175,6 +209,8 @@ WS: 3
 
 Risk: High
 
+Status: Not completed
+
 **US 06.02.01: As a rider, I want to see the current request, even if I am offline.**
 
 Rationale: Whatever the stage (requesting, in progress, etc.) the rider was in prior to going offline, will still show that stage.
@@ -183,6 +219,7 @@ WS: 3
 
 Risk: High
 
+Status: Not completed
 
 ### **Location**
 
@@ -195,6 +232,8 @@ WS: 3
 
 Risk: high
 
+Status: Complete
+
 **US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.**
 
 Rationale: Drivers should be able to see all available ride start locations with respect to their position on the map view. When a start location is selected, the next view should show the path to the destination, a preview of the rider's profile, and an estimate of the cost.
@@ -202,6 +241,8 @@ Rationale: Drivers should be able to see all available ride start locations with
 WS: 3
 
 Risk: high
+
+Status: Complete
 
 ### **Payment**
 
@@ -214,6 +255,8 @@ WS: 3
 
 Risk: high
 
+Status: Complete
+
 **US 08.02.01: As a driver, I want to scan my rider's QR-Bucks to get paid!**
 
 Rationale: Driver should be able to scan a QR code using their camera that represents a payment value and then this payment value is added to the driver's total and deducted from the driver's total
@@ -221,3 +264,5 @@ Rationale: Driver should be able to scan a QR code using their camera that repre
 WS: 3
 
 Risk: high
+
+Status: Not completed
