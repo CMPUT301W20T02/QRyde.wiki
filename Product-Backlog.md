@@ -68,24 +68,21 @@ Status: Not completed
 
 Rationale: Rider should be able to confirm to the app when a driver has succesfully accepted their ride request and then open the payment feature of the app to pay the driver upon arrival
 
-Status: Complete
-
 WS: 1
 
 Risk: low
+
+Status: Complete
 
 **US 01.08.01: As a rider, I want to cancel a ride before the rider picks me up.**
 
 Rationale: Rider should be able to cancel a ride request after a driver has successfully accepted the ride request but before they are picked up by the driver
 
-Status: Complete
-
 WS: 2
 
 Risk: medium
 
-Status: Not completed
-
+Status: Complete
 
 **US 1.10.01: As a rider, I want to see the driver's profile and ratings.**
 
@@ -123,7 +120,7 @@ Status: Not completed
 ### **User profile**
 
 
-US 03.01.01: As a user, I want a profile with a unique username and my contact information.
+**US 03.01.01: As a user, I want a profile with a unique username and my contact information.**
 
 Rationale: Riders and Drivers should be able to set up a profile which is indexed by a unique username and it contains their contact information (phone number, email)
 
@@ -133,7 +130,7 @@ Risk: low
 
 Status: Not completed
 
-US 03.02.01: As a user, I want to edit the contact information in my profile.
+**US 03.02.01: As a user, I want to edit the contact information in my profile.**
 
 Rationale: Riders and Drivers should be able to go into their profile and update their contact information
 
@@ -143,7 +140,7 @@ Risk: medium
 
 Status: Not completed
 
-US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+**US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.**
 
 Rationale: Riders should be able to see the contact information of a driver when they click on the drivers profile. Similarly a driver should be able to see the contact information of a rider when they click on the drivers profile
 
@@ -156,7 +153,7 @@ Status: Not completed
 ### **Searching**
 
 
-US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.
+**US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.**
 
 Rationale: Drivers, within a certain range of a rider, will be alerted when a rider requests a ride. Drivers that accepts the request will be chosen by the rider. 
 
@@ -169,7 +166,7 @@ Status: Not completed
 ### **Accepting**
 
 
-US 05.01.01: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
+**US 05.01.01: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.**
 
 Rationale: When a rider requests a ride, drivers that accept the request will be chosen by the rider. Once the driver is chosen, the driver will have to confirm the request and then will be accepting to pick up the rider and the payment method. Once the ride is complete, the payment method used will transfer the money to the driver account. 
 
@@ -179,7 +176,7 @@ Risk: High
 
 Status: Complete
 
-US 05.02.01: As a driver, I want to view the current active request.
+**US 05.02.01: As a driver, I want to view the current active request.**
 
 Rationale: Once a driver accepts a rider request, the driver will be provided details about the rider including name, username, payment type and destination. When the ride is done, the current request will go into history.
 
@@ -187,7 +184,7 @@ WS: 1
 
 Risk: low
 
-US 05.03.01: As a driver, I want to be notified if my ride offer was accepted.
+**US 05.03.01: As a driver, I want to be notified if my ride offer was accepted.**
 
 Rationale: Once a rider requests a ride, all drivers that accepted the request will be chosen by the rider. When a rider chooses a driver, there will be a notification sent to the driver stating that their offer was accepted. 
 
