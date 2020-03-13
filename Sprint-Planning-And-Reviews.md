@@ -13,11 +13,11 @@ US 01.02.01: As a rider, I want to see current request I have open.
 
 US 01.03.01: As a rider, I want to be notified if my request is accepted.
 
+US 01.04.01: As a rider, I want to cancel requests.
+
 US 05.01.01: As a driver, I want to accept a request I agree with and accept that offered payment upon completion.
 
 US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.
-
-US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.
 
 **Work distribution:**
 
@@ -38,6 +38,9 @@ US 08.02.01: As a driver, I want to scan my rider's QR-Bucks to get paid!
 US 07.01.01: As a rider, I want to specify a start and end geo-locations on a map for a request.
 
 US 07.02.01: As a driver, I want to view start and end geo locations on a map for a request.
+
+US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.
+
 
 **Work distribution**
 
