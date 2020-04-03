@@ -9,7 +9,7 @@ shanerrr
 MayowaL
 n00b4ever
 
-### Project Part 2 Deliverables
+### Project Deliverables (Updated for every part)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T02/QRyde/wiki/Glossary-and-Information-Sources)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T02/QRyde/wiki/Object-Oriented-Analysis)
 * [Product Backlog](https://github.com/CMPUT301W20T02/QRyde/wiki/Product-Backlog)
