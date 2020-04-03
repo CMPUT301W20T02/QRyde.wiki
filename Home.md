@@ -13,7 +13,7 @@ n00b4ever
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T02/QRyde/wiki/Glossary-and-Information-Sources)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T02/QRyde/wiki/Object-Oriented-Analysis)
 * [Product Backlog](https://github.com/CMPUT301W20T02/QRyde/wiki/Product-Backlog)
-* [Storyboard Sequences](https://github.com/CMPUT301W20T02/QRyde/blob/master/Storyboard/QRyde_Storyboard.pdf)
+* [Storyboard Sequences](https://github.com/CMPUT301W20T02/QRyde/wiki/Storyboard-Sequence)
 * [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/tree/master/Storyboard/Part_2_Storyboard_Pictures)
 * [Work Distribution](https://github.com/CMPUT301W20T02/QRyde/wiki/Work-Distribution)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W20T02/QRyde/wiki/Sprint-Planning-And-Reviews)
