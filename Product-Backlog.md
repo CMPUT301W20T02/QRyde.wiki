@@ -52,7 +52,7 @@ WS: 3
 
 Risk: High 
 
-Status: Not completed
+Status: Complete
 
 **US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.**
 
@@ -62,7 +62,7 @@ WS: 2
 
 Risk: Medium
 
-Status: Not completed
+Status: Complete
 
 **US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
 
@@ -92,7 +92,7 @@ WS: medium
 
 Risk: 2
 
-Status: Not completed
+Status: Complete
 
 **US 1.11.01: As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.**
 
@@ -102,7 +102,7 @@ WS: medium
 
 Risk: 2
 
-Status: Not completed
+Status: Complete
 
 ### **Status**
 
@@ -115,7 +115,7 @@ WS: 3
 
 Risk: high
 
-Status: Not completed
+Status: Complete
 
 ### **User profile**
 
@@ -128,7 +128,7 @@ WS: 1
 
 Risk: low
 
-Status: Not completed
+Status: Complete
 
 **US 03.02.01: As a user, I want to edit the contact information in my profile.**
 
@@ -138,7 +138,7 @@ WS: 2
 
 Risk: medium
 
-Status: Not completed
+Status: Complete
 
 **US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.**
 
@@ -148,7 +148,7 @@ WS: 2
 
 Risk: medium
 
-Status: Not completed
+Status: Complete
 
 ### **Searching**
 
@@ -161,7 +161,7 @@ WS: 2
 
 Risk: High
 
-Status: Not completed
+Status: Complete
 
 ### **Accepting**
 
@@ -206,7 +206,7 @@ WS: 3
 
 Risk: High
 
-Status: Not completed
+Status: Complete
 
 **US 06.02.01: As a rider, I want to see the current request, even if I am offline.**
 
@@ -216,7 +216,7 @@ WS: 3
 
 Risk: High
 
-Status: Not completed
+Status: Complete
 
 ### **Location**
 
@@ -262,4 +262,4 @@ WS: 3
 
 Risk: high
 
-Status: Not completed
+Status: Complete
