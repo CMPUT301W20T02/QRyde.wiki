@@ -14,7 +14,7 @@ n00b4ever
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T02/QRyde/wiki/Object-Oriented-Analysis)
 * [Product Backlog](https://github.com/CMPUT301W20T02/QRyde/wiki/Product-Backlog)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T02/QRyde/wiki/Storyboard-Sequence)
-* [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/tree/master/Storyboard/Part_2_Storyboard_Pictures)
+* [User Interface Mockup](https://github.com/CMPUT301W20T02/QRyde/tree/master/visual)
 * [Work Distribution](https://github.com/CMPUT301W20T02/QRyde/wiki/Work-Distribution)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W20T02/QRyde/wiki/Sprint-Planning-And-Reviews)
 
